@@ -3,3 +3,5 @@ Godeps/*
 coverage.out
 count.out
 .cover
+config.bat
+node_modules
